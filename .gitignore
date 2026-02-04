@@ -1,0 +1,10 @@
+# Ignore the data file (keep your money secret!)
+bank_statement.csv
+
+# Ignore build folders from PyInstaller
+dist/
+build/
+*.spec
+
+# Ignore Python system files
+__pycache__/
